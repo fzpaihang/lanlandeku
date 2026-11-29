@@ -1,8 +1,8 @@
 {
  "board": "名人堂",
  "boardType": 4,
- "updatedAt": "2026-11-28 21:43:53",
- "updatedTs": 1795873433,
+ "updatedAt": "2026-11-29 21:44:23",
+ "updatedTs": 1795959863,
  "hasPrev": true,
  "total": 10,
  "rows": [
@@ -31,13 +31,13 @@
    "userid": 8047181080,
    "name": "浅笑",
    "menpai": "天竞门",
-   "lv": 3798,
-   "kongfu": 1999.33,
-   "exp": 5498652090.5857,
-   "money": 764193604,
-   "yueli": 1950358,
-   "xiayi": 422730.6,
-   "looks": 14751,
+   "lv": 3800,
+   "kongfu": 2000,
+   "exp": 5505809586.1361,
+   "money": 765746395,
+   "yueli": 1951807,
+   "xiayi": 425660.6,
+   "looks": 14750,
    "fuyuan": 238,
    "age": 405,
    "sex": "女",
@@ -83,8 +83,8 @@
    "sex": "男",
    "wuxing": 255,
    "inheritCount": null,
-   "prevRank": 7,
-   "delta": 3
+   "prevRank": 4,
+   "delta": 0
   },
   {
    "rank": 5,
@@ -93,18 +93,18 @@
    "menpai": "雪山寺",
    "lv": 3861,
    "kongfu": 2020.33,
-   "exp": 5773966478.3866,
-   "money": 1653350892,
-   "yueli": 1161464,
+   "exp": 5776511024.1261,
+   "money": 1653632694.1419,
+   "yueli": 1161806,
    "xiayi": -40350,
-   "looks": 8705,
+   "looks": 8707,
    "fuyuan": 240,
    "age": 424,
    "sex": "男",
    "wuxing": 255,
    "inheritCount": null,
-   "prevRank": 4,
-   "delta": -1
+   "prevRank": 5,
+   "delta": 0
   },
   {
    "rank": 6,
@@ -123,8 +123,8 @@
    "sex": "男",
    "wuxing": 255,
    "inheritCount": null,
-   "prevRank": 5,
-   "delta": -1
+   "prevRank": 6,
+   "delta": 0
   },
   {
    "rank": 7,
@@ -143,8 +143,8 @@
    "sex": "男",
    "wuxing": 10,
    "inheritCount": null,
-   "prevRank": 6,
-   "delta": -1
+   "prevRank": 7,
+   "delta": 0
   },
   {
    "rank": 8,
