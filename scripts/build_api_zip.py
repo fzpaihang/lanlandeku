@@ -5,8 +5,9 @@
 包里 = cloud/fc_index.py（入口）+ apk/ 下已跑通的协议核心（fetch / lookup_core / aes_pure / names.json）。
 协议核心**只有 apk/ 一份源**，这里只做复制，避免两份代码各自漂移。
 
-注意：入口源文件放在 cloud/ 而不是 api/——api/ 留给 Vercel 的 Python 函数，
-两边入口同名会被平台误当成对方的 handler。
+注意：入口源文件放在 cloud/ 而不是 api/——历史上 api/ 留给 Vercel 的 Python 函数，
+两边入口同名会被平台误当成对方的 handler。api/ 目录已于 2026-12-05 删除，
+但生成目录 api/build/ 仍按原路径（.gitignore 已忽略）。
 
 用法： python scripts/build_api_zip.py [--stage-only]
 """

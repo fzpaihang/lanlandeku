@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """把 uid → 昵称 归档进 data/extra-names.json（GitHub Contents API）。
 
-两处复用，保证只有一份实现：
+只有一处复用：
     scripts/query_issue.py   Issue 查询成功后归档
-    api/query.py             Vercel 函数查询成功后归档（当前暂不可达，保留）
+
+（历史上 api/query.py 的 Vercel 函数内联过一份同样的逻辑，该文件已于 2026-12-05 删除）
 
 环境变量：
     GH_TOKEN  需要 Contents: Read and write

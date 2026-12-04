@@ -1,7 +1,14 @@
 # 项目当前状态（交接用）
 
 > 这份文件代替「翻聊天记录」。**新会话先读它，再按需读具体文档**。
-> 最后更新：2026-11-26 22:10（**名人堂三批次首次真跑全部成功：480s / 343s / 112s，11 区 hall.json 全部刷新**）
+> 最后更新：2026-12-05 00:20（**Vercel 项目已彻底删除：控制台项目下线 + 仓库 `vercel.json` / `.vercelignore` / `api/` 全部移除**）
+<br>**① 起因**：用户在 Vercel 控制台看到 `fz-uid` 团队 Functions Storage **7.54 GB / 10 GB（75%）** 告警。查证：项目 `fz-uid/lanlandeku` 是 GitHub Pages 的逐字节镜像，挂在仓库 Git 集成上，`data/` 每次定时提交都触发一次重新部署（近 30 天 ≥100 次 commit）；而 `vercel.json` 的 `"includeFiles": "**"` 把**整仓**打进 serverless 函数包，`.vercelignore` 漏掉了 `data/servers/*/profiles/`（5.56 MB / 683 文件）、`apk/fonts/`（7.07 MB）、`__pycache__/`（0.91 MB）。同期 Function Invocations 只有 **1** —— 纯粹是历史部署包堆积，Vercel 不自动清理。
+<br>**② 顺带发现函数本来就是坏的**：`GET /api/query?uid=…&server=taptap` → HTTP 500 `_fast_single() got an unexpected keyword argument 'deadline'`（`api/query.py:164` 的补丁函数签名没跟上 `apk/lookup_core.py:962` 的 `deadline=None` 形参）；`?diag=1` 显示握手 8 秒超时、`errcode=-1`（机房出口被游戏风控）。
+<br>**③ 已做**：①控制台删项目（`lanlandeku.vercel.app` 现 HTTP **404**，用户自己点的；注意用户一开始点错层级 —— Team Settings 的 Delete Team 对最后一个 Hobby 团队永远灰着，必须进 `vercel.com/<team>/<project>/settings` 底部 Delete Project）；②仓库删 `vercel.json`(190 B)、`.vercelignore`(109 B)、`api/` 整个目录（13 文件 / 367,568 B）；③`scripts/preflight.py` 移除「云函数 staging」WARN 段；④`cloud/archive_name.py` docstring 去掉第二处复用；⑤`scripts/build_api_zip.py` docstring 更新；⑥文档三处（`docs/代码流程梳理.md` 新增 §10.6、`docs/网页维护操作手册.md`、`README.md`）同步。`scripts/publish.py` 的 `api/build/` 拒绝项**保留**（`build_api_zip.py` 仍在用该路径）。
+<br>**④ 验证**：`py_compile` 四个脚本 exit=0；`preflight` **13 通过 / 1 警告 / 0 失败**（WARN 只剩经验快照窗口）；`check_drift` 远端已无 vercel 相关文件。
+<br>**⑤ 不受影响**：APK 网页地址 `apk/app_ui.py:349 WEB_BASE` 与热更地址 `apk/main.py:25 UPDATE_BASE` 都指向 GitHub Pages；网页四页不引 `/api/`；`.github/workflows/*.yml` 零处提到 Vercel。
+<br>**⑥ 铁律**：以后**不要**再给这个仓库挂任何「Git 集成自动部署」平台 —— 数据 cron 一天十几次 push，任何按提交构建且有存储配额的平台都会被历史构建堆满。
+<br>——上一条：2026-11-26 22:10（**名人堂三批次首次真跑全部成功：480s / 343s / 112s，11 区 hall.json 全部刷新**）
 <br>**① 实测**：三条 hall cron（北京 20:00 / 20:20 / 20:40）当天首次真跑：`hall_b1` run **`45825230718` success 480s**（抓档案 415s）、`hall_b2` run **`45831009090` success 343s**（抓档案 273s）、`hall_b3` run **`45833814348` success 112s**（抓档案 ~70s）。对照改造前三次定时任务 **3620 / 3621 / 3621 秒被 60 分钟 timeout 强杀**（`45023568576` / `45179389947` / `45398760125`）。
 <br>**② `--hall-only` 生效率**：抓档案每区只写 9–12 份 —— b1 12/10/9/10（四区）、b2 9/10/10/10、b3 10/10/10，全部「失败 0 份」；对比修复前每轮约 950 份。
 <br>**③ 数据落地**：线上 11 区 `hall.json` 全部刷新 —— taptap 21:02:43 / taptap_2 21:02:51 / taptap_3 21:02:58 / taptap_4 21:03:05 / 4399 21:38:22 / yyh 21:38:32 / guanfang 21:38:42 / huawei 21:38:49 / ios1 21:55:33 / ios2 21:55:40 / ios3 21:55:46；行数 10/10/9/10/9/10/10/10/10/10/10（taptap_3、4399 各 9 行＝剔掉对应隐藏玩家）。
@@ -510,6 +517,11 @@ URL 形态：`?me=<sha256>`（网页手填）或 `?k=<sha256>`（APK 用的，�
 
 | 版本 | 内容 |
 |---|---|
+| 网页/仓库 | **2026-12-05 00:20 彻底删除 Vercel 部署（用户发 Vercel 额度告警截图）**。
+<br>**起因**：`fz-uid` 团队 Functions Storage **7.54 GB / 10 GB**。`fz-uid/lanlandeku` 是 GitHub Pages 逐字节镜像，挂仓库 Git 集成，`data/` 每次 cron 提交都重新部署（30 天 ≥100 commit）；`vercel.json` 的 `includeFiles:"**"` 把整仓打进函数包，`.vercelignore` 漏 `data/servers/*/profiles/`(5.56 MB/683 文件)、`apk/fonts/`(7.07 MB)、`__pycache__/`(0.91 MB)。Function Invocations 仅 **1** —— 全是历史部署包堆积。
+<br>**顺带**：函数本身早坏 —— `/api/query?uid=…` → HTTP 500 `_fast_single() got an unexpected keyword argument 'deadline'`（`api/query.py:164` 签名没跟上 `apk/lookup_core.py:962`）；`?diag=1` 握手 8 秒超时、`errcode=-1`。
+<br>**删除**：①控制台项目删除（`lanlandeku.vercel.app` → 404；用户先点错到 Team Settings，Delete Team 对最后一个 Hobby 团队永远灰）；②仓库删 `vercel.json`、`.vercelignore`、`api/`（13 文件/367,568 B）；③`preflight.py` 移除云函数 staging WARN；④`cloud/archive_name.py`、`build_api_zip.py` docstring 更新；⑤`docs/代码流程梳理.md` 新增 §10.6、`docs/网页维护操作手册.md`、`README.md` 同步。`publish.py` 的 `api/build/` 拒绝项保留。
+<br>**验证**：`py_compile` exit=0；`preflight` **13 通过 / 1 警告 / 0 失败**（WARN 只剩经验快照窗口）。APK 与网页四页均不依赖 Vercel。 |
 | CI | **2026-11-26 22:10 名人堂三批次首次真跑全部成功**（480s / 343s / 112s，对照旧 3620–3621s 强杀）。
 <br>**实测**：`hall_b1` run `45825230718` success **480s**（探测 25s / 抓榜 26s / 抓档案 415s，12/10/9/10 份）、`hall_b2` run `45831009090` success **343s**（21s / 32s / 273s，9/10/10/10 份）、`hall_b3` run `45833814348` success **112s**（10/10/10 份），全部「失败 0 份」。
 <br>**数据**：线上 11 区 `hall.json` 全部刷新到 21:02–21:55（b1 四区 21:02–21:03、b2 四区 21:38、b3 三区 21:55），行数 10/10/9/10/9/10/10/10/10/10/10。

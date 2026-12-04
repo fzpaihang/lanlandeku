@@ -64,7 +64,7 @@ fzjh-rank/
 │  ├─ stamp_assets.py         把 html 里的 ?v= 刷成资源内容哈希
 │  ├─ summary.py              输出刷新摘要（CI 用）
 │  ├─ serve.py                本地预览（正式站不需要）
-│  └─ serve_api.py            本地联调：静态站 + /api/query
+│  └─ serve_api.py            本地联调：静态站 + /api/query（handler 现场生成）
 ├─ apk/                       安卓 App：昵称/UID 查实时档案、结果回写昵称库、可跳高手榜
 ├─ .github/workflows/
 │  ├─ refresh.yml             五分区定时抓取
@@ -161,6 +161,8 @@ python scripts\stamp_assets.py
 
 ```
 lookup.html  →  云函数 /api/query  →  游戏接口（握手 + get_user_info，2 次请求）  →  档案 JSON
+
+> 注：Vercel 版 `api/query.py` 已于 2026-12-05 删除（额度被函数包存满），现在只剩 `cloud/fc_index.py` 这一份可部署入口。
 ```
 
 ### 三个方案实测结果（2026-11）

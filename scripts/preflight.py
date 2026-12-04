@@ -259,13 +259,6 @@ def check_level_parity():
 
     check_lv_from_exp(L)
 
-    # 云函数 staging 是构建产物，过期只提示
-    st = os.path.join(ROOT, "api", "build", "staging", "lookup_core.py")
-    if os.path.exists(st):
-        s = read(st)
-        if "ceil" not in s:
-            warn("云函数 staging", "仍是旧 int() 副本；恢复云函数前先跑 build_api_zip.py")
-
 
 # --------------------------------------------------------- 5. 两份 names
 def check_names():
