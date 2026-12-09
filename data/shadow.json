@@ -2,8 +2,8 @@
  "servers": {
   "taptap": {
    "server": "taptap",
-   "updatedAt": "2026-12-09 06:51:48",
-   "updatedTs": 1796770308,
+   "updatedAt": "2026-12-10 07:05:21",
+   "updatedTs": 1796857521,
    "boardTotal": 100,
    "rows": [
     {
@@ -13,7 +13,7 @@
      "menpai": "问情宫",
      "lv": 3742,
      "kongfu": 1980.33,
-     "exp": 5257861105.0,
+     "exp": 5258458275.0,
      "money": 379027530,
      "yueli": 869060,
      "xiayi": 583290.5,
@@ -30,13 +30,13 @@
      "expSrc": "profile"
     },
     {
-     "rank": 43,
+     "rank": 44,
      "userid": 6622657,
      "name": "微生梦",
      "menpai": "蓬莱岛",
      "lv": 3466,
      "kongfu": 1887.67,
-     "exp": 4179125922.0,
+     "exp": 4179658049.0,
      "money": 376313102,
      "yueli": 748817,
      "xiayi": 189752,
@@ -47,15 +47,15 @@
      "wuxing": 175,
      "inheritCount": 5,
      "prevRank": 43,
-     "delta": 0,
+     "delta": -1,
      "expBoard": 4168986501.0753,
      "lvBoard": 3463,
      "expSrc": "profile"
     }
    ],
-   "mergedAt": "2026-12-09 21:36:02"
+   "mergedAt": "2026-12-10 07:24:48"
   }
  },
- "updatedAt": "2026-12-09 06:51:48",
- "updatedTs": 1796770308
+ "updatedAt": "2026-12-10 07:05:21",
+ "updatedTs": 1796857521
 }
