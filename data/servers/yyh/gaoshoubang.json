@@ -1,8 +1,8 @@
 {
  "board": "高手榜",
  "boardType": 1,
- "updatedAt": "2026-12-12 14:53:28",
- "updatedTs": 1797058408,
+ "updatedAt": "2026-12-12 18:22:43",
+ "updatedTs": 1797070963,
  "hasPrev": true,
  "total": 20,
  "rows": [
@@ -13,7 +13,7 @@
    "menpai": "武当派",
    "lv": 3546,
    "kongfu": 1898.56,
-   "exp": 4476070135.0,
+   "exp": 4476184885.0,
    "money": 334359080,
    "yueli": 1103538,
    "xiayi": 131495.9,
@@ -266,10 +266,10 @@
    "menpai": "永夜楼",
    "lv": 2262,
    "kongfu": 1481.78,
-   "exp": 1164590303.0,
-   "money": 44651642,
+   "exp": 1164668303.0,
+   "money": 44651442,
    "yueli": 270377,
-   "xiayi": 43578.4,
+   "xiayi": 44778.4,
    "looks": 942,
    "fuyuan": 143,
    "age": 149,
@@ -278,7 +278,7 @@
    "inheritCount": 5,
    "prevRank": 12,
    "delta": 0,
-   "expBoard": 1164583302.8438,
+   "expBoard": 1164668302.8438,
    "lvBoard": 2262,
    "expSrc": "profile"
   },
@@ -299,8 +299,8 @@
    "sex": "女",
    "wuxing": 185,
    "inheritCount": 5,
-   "prevRank": 14,
-   "delta": 1,
+   "prevRank": 13,
+   "delta": 0,
    "expBoard": 1036160389.5998,
    "lvBoard": 2176,
    "expSrc": "profile"
@@ -322,8 +322,8 @@
    "sex": "男",
    "wuxing": 20,
    "inheritCount": 5,
-   "prevRank": 13,
-   "delta": -1,
+   "prevRank": 14,
+   "delta": 0,
    "expBoard": 1442526877.3649,
    "lvBoard": 2430,
    "expSrc": "profile"
@@ -468,5 +468,5 @@
   }
  ],
  "expSrc": "mixed",
- "mergedAt": "2026-12-12 16:00:29"
+ "mergedAt": "2026-12-12 18:31:08"
 }

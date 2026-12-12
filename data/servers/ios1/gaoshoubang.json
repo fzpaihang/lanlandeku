@@ -1,8 +1,8 @@
 {
  "board": "高手榜",
  "boardType": 1,
- "updatedAt": "2026-12-12 14:56:27",
- "updatedTs": 1797058587,
+ "updatedAt": "2026-12-12 18:23:40",
+ "updatedTs": 1797071020,
  "hasPrev": true,
  "total": 50,
  "rows": [
@@ -81,11 +81,11 @@
    "name": "轶丶中棠",
    "menpai": "虚渺宫",
    "lv": 3968,
-   "kongfu": 2055.67,
+   "kongfu": 2056,
    "exp": 6267838746.0,
-   "money": 160626390.30296,
-   "yueli": 1244433.5,
-   "xiayi": -274857.8,
+   "money": 161647631.79499,
+   "yueli": 1245113.5,
+   "xiayi": -274897.8,
    "looks": 15425,
    "fuyuan": 299,
    "age": 424,
@@ -94,8 +94,8 @@
    "inheritCount": 5,
    "prevRank": 4,
    "delta": 0,
-   "expBoard": 6262237881.5453,
-   "lvBoard": 3967,
+   "expBoard": 6267838746.2442,
+   "lvBoard": 3968,
    "expSrc": "profile"
   },
   {
@@ -243,7 +243,7 @@
    "menpai": "唐门",
    "lv": 3636,
    "kongfu": 1944.33,
-   "exp": 4823712754.0,
+   "exp": 4823713254.0,
    "money": 511470451,
    "yueli": 1039162.25,
    "xiayi": -94506.2,
@@ -1158,5 +1158,5 @@
   }
  ],
  "expSrc": "mixed",
- "mergedAt": "2026-12-12 16:00:29"
+ "mergedAt": "2026-12-12 18:31:08"
 }
