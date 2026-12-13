@@ -1,8 +1,8 @@
 {
  "board": "高手榜",
  "boardType": 1,
- "updatedAt": "2026-12-13 07:19:21",
- "updatedTs": 1797117561,
+ "updatedAt": "2026-12-13 09:39:54",
+ "updatedTs": 1797125994,
  "hasPrev": true,
  "total": 49,
  "rows": [
@@ -230,8 +230,8 @@
    "sex": "男",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": 11,
-   "delta": 1,
+   "prevRank": 10,
+   "delta": 0,
    "expBoard": 3978433737.754,
    "lvBoard": 3409,
    "expSrc": "profile"
@@ -253,8 +253,8 @@
    "sex": "女",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": 10,
-   "delta": -1,
+   "prevRank": 11,
+   "delta": 0,
    "expBoard": 3957085091.3307,
    "lvBoard": 3403,
    "expSrc": "profile"
@@ -494,12 +494,12 @@
    "userid": 4048468937,
    "name": "谜团",
    "menpai": "永夜楼",
-   "lv": 3106,
-   "kongfu": 1768.67,
-   "exp": 3010090693.0,
-   "money": 157400206,
-   "yueli": 603280,
-   "xiayi": -124194.2,
+   "lv": 3107,
+   "kongfu": 1769,
+   "exp": 3012079282.0,
+   "money": 157940743,
+   "yueli": 603560,
+   "xiayi": -124234.2,
    "looks": 6727,
    "fuyuan": 165,
    "age": 253,
@@ -508,8 +508,8 @@
    "inheritCount": 5,
    "prevRank": 22,
    "delta": 0,
-   "expBoard": 3009448840.5715,
-   "lvBoard": 3106,
+   "expBoard": 3011899255.046,
+   "lvBoard": 3107,
    "expSrc": "profile"
   },
   {
@@ -678,9 +678,9 @@
    "userid": 4048112512,
    "name": "夜天无",
    "menpai": "丐帮",
-   "lv": 2964,
+   "lv": 2965,
    "kongfu": 1713,
-   "exp": 2616740649.0,
+   "exp": 2618599568.0,
    "money": 203859124,
    "yueli": 985792,
    "xiayi": 69677,
@@ -749,7 +749,7 @@
    "menpai": "蓬莱岛",
    "lv": 2864,
    "kongfu": 1687.67,
-   "exp": 2359327387.0,
+   "exp": 2361188272.0,
    "money": 200669587,
    "yueli": 553803,
    "xiayi": -108259.5,
@@ -1135,5 +1135,5 @@
   }
  ],
  "expSrc": "mixed",
- "mergedAt": "2026-12-13 07:45:50"
+ "mergedAt": "2026-12-13 09:46:34"
 }
