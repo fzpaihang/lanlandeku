@@ -1,8 +1,8 @@
 {
  "board": "高手榜",
  "boardType": 1,
- "updatedAt": "2026-12-13 07:20:16",
- "updatedTs": 1797117616,
+ "updatedAt": "2026-12-13 08:14:02",
+ "updatedTs": 1797120842,
  "hasPrev": true,
  "total": 50,
  "rows": [
@@ -243,7 +243,7 @@
    "menpai": "唐门",
    "lv": 3214,
    "kongfu": 1804.33,
-   "exp": 3335299754.0,
+   "exp": 3335361857.0,
    "money": 25173145,
    "yueli": 692585,
    "xiayi": -2377,
@@ -495,10 +495,10 @@
    "name": "斩仙",
    "menpai": "拜日教",
    "lv": 3220,
-   "kongfu": 1709.11,
+   "kongfu": 1713,
    "exp": 3353336483.0,
-   "money": 100244395.55888,
-   "yueli": 838069,
+   "money": 101002629.60326,
+   "yueli": 838414,
    "xiayi": -571366,
    "looks": 1739,
    "fuyuan": 187,
@@ -506,9 +506,9 @@
    "sex": "女",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": 24,
-   "delta": 2,
-   "expBoard": 3351634483.2837,
+   "prevRank": 22,
+   "delta": 0,
+   "expBoard": 3353336482.966,
    "lvBoard": 3220,
    "expSrc": "profile"
   },
@@ -529,8 +529,8 @@
    "sex": "女",
    "wuxing": 15,
    "inheritCount": 5,
-   "prevRank": 22,
-   "delta": -1,
+   "prevRank": 23,
+   "delta": 0,
    "expBoard": 2529683034.2696,
    "lvBoard": 2931,
    "expSrc": "profile"
@@ -552,8 +552,8 @@
    "sex": "女",
    "wuxing": 10,
    "inheritCount": 5,
-   "prevRank": 23,
-   "delta": -1,
+   "prevRank": 24,
+   "delta": 0,
    "expBoard": 2427373772.2686,
    "lvBoard": 2891,
    "expSrc": "profile"
@@ -736,8 +736,8 @@
    "sex": "女",
    "wuxing": 10,
    "inheritCount": 5,
-   "prevRank": 33,
-   "delta": 1,
+   "prevRank": 32,
+   "delta": 0,
    "expBoard": 2238113871.3641,
    "lvBoard": 2814,
    "expSrc": "profile"
@@ -759,8 +759,8 @@
    "sex": "男",
    "wuxing": 71,
    "inheritCount": 5,
-   "prevRank": 32,
-   "delta": -1,
+   "prevRank": 33,
+   "delta": 0,
    "expBoard": 2145462754.7657,
    "lvBoard": 2774,
    "expSrc": "profile"
@@ -1158,5 +1158,5 @@
   }
  ],
  "expSrc": "mixed",
- "mergedAt": "2026-12-13 07:45:50"
+ "mergedAt": "2026-12-13 08:31:54"
 }
