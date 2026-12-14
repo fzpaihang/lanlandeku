@@ -1,8 +1,8 @@
 {
  "board": "名人堂",
  "boardType": 4,
- "updatedAt": "2026-12-13 12:54:42",
- "updatedTs": 1797137682,
+ "updatedAt": "2026-12-14 11:59:32",
+ "updatedTs": 1797220772,
  "hasPrev": true,
  "total": 10,
  "rows": [
@@ -123,28 +123,28 @@
    "sex": "男",
    "wuxing": 10,
    "inheritCount": 5,
-   "prevRank": 7,
-   "delta": 1
+   "prevRank": 6,
+   "delta": 0
   },
   {
    "rank": 7,
    "userid": 8046905777,
    "name": "白掌门",
    "menpai": "拜日教",
-   "lv": 3835,
-   "kongfu": 2011.67,
-   "exp": 5660204005.4194,
-   "money": 286844881,
-   "yueli": 1152502,
-   "xiayi": -1907964,
-   "looks": 7680,
+   "lv": 3838,
+   "kongfu": 2012.67,
+   "exp": 5673986831.3254,
+   "money": 292270405,
+   "yueli": 1154848,
+   "xiayi": -2006164,
+   "looks": 7681,
    "fuyuan": 261,
    "age": 424,
    "sex": "男",
    "wuxing": 255,
-   "inheritCount": null,
-   "prevRank": 6,
-   "delta": -1
+   "inheritCount": 5,
+   "prevRank": 7,
+   "delta": 0
   },
   {
    "rank": 8,
