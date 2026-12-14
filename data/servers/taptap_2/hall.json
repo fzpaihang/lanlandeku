@@ -1,8 +1,8 @@
 {
  "board": "名人堂",
  "boardType": 4,
- "updatedAt": "2026-12-13 11:57:44",
- "updatedTs": 1797134264,
+ "updatedAt": "2026-12-14 11:16:34",
+ "updatedTs": 1797218194,
  "hasPrev": true,
  "total": 10,
  "rows": [
@@ -11,17 +11,17 @@
    "userid": 18026936230,
    "name": "玉虚元始",
    "menpai": "官府",
-   "lv": 3373,
-   "kongfu": 1857.67,
-   "exp": 3853878772.7621,
-   "money": 375738251,
-   "yueli": 1240063,
-   "xiayi": 7515512.7,
+   "lv": 3374,
+   "kongfu": 1819.11,
+   "exp": 3856476169.7725,
+   "money": 376227167,
+   "yueli": 1240338,
+   "xiayi": 7521072.7,
    "looks": 6250,
    "fuyuan": 203,
    "age": 302,
    "sex": "女",
-   "wuxing": 15,
+   "wuxing": 237,
    "inheritCount": 5,
    "prevRank": 1,
    "delta": 0
@@ -71,13 +71,13 @@
    "userid": 18026927515,
    "name": "醉绾清风",
    "menpai": "丐帮",
-   "lv": 3102,
-   "kongfu": 1767.33,
-   "exp": 2997093199.6183,
-   "money": 29667819.565394,
-   "yueli": 1046715,
+   "lv": 3103,
+   "kongfu": 1767.67,
+   "exp": 3000059703.9613,
+   "money": 30251359.962963,
+   "yueli": 1047065,
    "xiayi": -1775.8,
-   "looks": 3410,
+   "looks": 3412,
    "fuyuan": 105,
    "age": 303,
    "sex": "男",
@@ -183,8 +183,8 @@
    "sex": "男",
    "wuxing": 15,
    "inheritCount": 5,
-   "prevRank": 10,
-   "delta": 1
+   "prevRank": 9,
+   "delta": 0
   },
   {
    "rank": 10,
@@ -203,8 +203,8 @@
    "sex": "男",
    "wuxing": 255,
    "inheritCount": null,
-   "prevRank": 9,
-   "delta": -1
+   "prevRank": 10,
+   "delta": 0
   }
  ]
 }
