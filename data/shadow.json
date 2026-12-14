@@ -2,8 +2,8 @@
  "servers": {
   "taptap": {
    "server": "taptap",
-   "updatedAt": "2026-12-13 17:27:51",
-   "updatedTs": 1797154071,
+   "updatedAt": "2026-12-14 17:52:13",
+   "updatedTs": 1797241933,
    "boardTotal": 100,
    "rows": [
     {
@@ -46,16 +46,16 @@
      "sex": "女",
      "wuxing": 175,
      "inheritCount": 5,
-     "prevRank": 44,
-     "delta": 2,
+     "prevRank": 42,
+     "delta": 0,
      "expBoard": 4185908436.9176,
      "lvBoard": 3468,
      "expSrc": "profile"
     }
    ],
-   "mergedAt": "2026-12-14 11:22:30"
+   "mergedAt": "2026-12-14 18:09:01"
   }
  },
- "updatedAt": "2026-12-13 17:27:51",
- "updatedTs": 1797154071
+ "updatedAt": "2026-12-14 17:52:13",
+ "updatedTs": 1797241933
 }
