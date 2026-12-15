@@ -1,8 +1,8 @@
 {
  "board": "高手榜",
  "boardType": 1,
- "updatedAt": "2026-12-15 11:59:43",
- "updatedTs": 1797307183,
+ "updatedAt": "2026-12-15 12:45:13",
+ "updatedTs": 1797309913,
  "hasPrev": true,
  "total": 50,
  "rows": [
@@ -266,7 +266,7 @@
    "menpai": "唐门",
    "lv": 3216,
    "kongfu": 1805,
-   "exp": 3339752275.0,
+   "exp": 3339755975.0,
    "money": 26892883,
    "yueli": 693420,
    "xiayi": -2397,
@@ -575,8 +575,8 @@
    "sex": "女",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": 26,
-   "delta": 1,
+   "prevRank": 25,
+   "delta": 0,
    "expBoard": 2339877719.9151,
    "lvBoard": 2856,
    "expSrc": "profile"
@@ -598,8 +598,8 @@
    "sex": "男",
    "wuxing": 15,
    "inheritCount": 5,
-   "prevRank": 25,
-   "delta": -1,
+   "prevRank": 26,
+   "delta": 0,
    "expBoard": 2338501505.1791,
    "lvBoard": 2855,
    "expSrc": "profile"
@@ -1158,5 +1158,5 @@
   }
  ],
  "expSrc": "mixed",
- "mergedAt": "2026-12-15 12:27:05"
+ "mergedAt": "2026-12-15 13:03:53"
 }
