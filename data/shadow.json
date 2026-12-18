@@ -2,8 +2,8 @@
  "servers": {
   "taptap": {
    "server": "taptap",
-   "updatedAt": "2026-12-17 10:03:54",
-   "updatedTs": 1797473034,
+   "updatedAt": "2026-12-18 09:14:32",
+   "updatedTs": 1797556472,
    "boardTotal": 100,
    "rows": [
     {
@@ -30,7 +30,7 @@
      "expSrc": "profile"
     },
     {
-     "rank": 41,
+     "rank": 42,
      "userid": 6622657,
      "name": "微生梦",
      "menpai": "蓬莱岛",
@@ -46,16 +46,16 @@
      "sex": "女",
      "wuxing": 175,
      "inheritCount": 5,
-     "prevRank": 42,
-     "delta": 1,
+     "prevRank": 41,
+     "delta": -1,
      "expBoard": 4185908436.9176,
      "lvBoard": 3468,
      "expSrc": "profile"
     }
    ],
-   "mergedAt": "2026-12-18 01:49:48"
+   "mergedAt": "2026-12-18 09:31:34"
   }
  },
- "updatedAt": "2026-12-17 10:03:54",
- "updatedTs": 1797473034
+ "updatedAt": "2026-12-18 09:14:32",
+ "updatedTs": 1797556472
 }
