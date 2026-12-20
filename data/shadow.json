@@ -2,8 +2,8 @@
  "servers": {
   "taptap": {
    "server": "taptap",
-   "updatedAt": "2026-12-19 09:02:34",
-   "updatedTs": 1797642154,
+   "updatedAt": "2026-12-20 08:30:52",
+   "updatedTs": 1797726652,
    "boardTotal": 100,
    "rows": [
     {
@@ -12,12 +12,12 @@
      "name": "微生念",
      "menpai": "问情宫",
      "lv": 3747,
-     "kongfu": 1981.33,
+     "kongfu": 1982.33,
      "exp": 5280076000.0,
-     "money": 381813767,
-     "yueli": 870985,
+     "money": 385314170,
+     "yueli": 873030,
      "xiayi": 583290.5,
-     "looks": 4883,
+     "looks": 4882,
      "fuyuan": 269,
      "age": 424,
      "sex": "女",
@@ -25,8 +25,8 @@
      "inheritCount": 5,
      "prevRank": 15,
      "delta": 0,
-     "expBoard": 5265096640.0799,
-     "lvBoard": 3744,
+     "expBoard": 5280075999.9725,
+     "lvBoard": 3747,
      "expSrc": "profile"
     },
     {
@@ -35,10 +35,10 @@
      "name": "微生梦",
      "menpai": "蓬莱岛",
      "lv": 3472,
-     "kongfu": 1890.33,
+     "kongfu": 1890.67,
      "exp": 4200814970.0,
-     "money": 382836990,
-     "yueli": 753159,
+     "money": 383103837,
+     "yueli": 753434,
      "xiayi": 190452,
      "looks": 4198,
      "fuyuan": 205,
@@ -48,14 +48,14 @@
      "inheritCount": 5,
      "prevRank": 42,
      "delta": 0,
-     "expBoard": 4198699355.6106,
-     "lvBoard": 3471,
+     "expBoard": 4200686323.9428,
+     "lvBoard": 3472,
      "expSrc": "profile"
     }
    ],
-   "mergedAt": "2026-12-20 00:42:36"
+   "mergedAt": "2026-12-20 08:48:54"
   }
  },
- "updatedAt": "2026-12-19 09:02:34",
- "updatedTs": 1797642154
+ "updatedAt": "2026-12-20 08:30:52",
+ "updatedTs": 1797726652
 }
