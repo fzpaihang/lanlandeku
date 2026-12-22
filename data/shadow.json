@@ -2,8 +2,8 @@
  "servers": {
   "taptap": {
    "server": "taptap",
-   "updatedAt": "2026-12-21 08:55:58",
-   "updatedTs": 1797814558,
+   "updatedAt": "2026-12-22 11:02:37",
+   "updatedTs": 1797908557,
    "boardTotal": 100,
    "rows": [
     {
@@ -13,7 +13,7 @@
      "menpai": "问情宫",
      "lv": 3748,
      "kongfu": 1982.33,
-     "exp": 5284324262.0,
+     "exp": 5284365742.0,
      "money": 385314170,
      "yueli": 873030,
      "xiayi": 583290.5,
@@ -53,9 +53,9 @@
      "expSrc": "profile"
     }
    ],
-   "mergedAt": "2026-12-22 04:59:59"
+   "mergedAt": "2026-12-22 11:23:43"
   }
  },
- "updatedAt": "2026-12-21 08:55:58",
- "updatedTs": 1797814558
+ "updatedAt": "2026-12-22 11:02:37",
+ "updatedTs": 1797908557
 }
