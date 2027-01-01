@@ -2,8 +2,8 @@
  "servers": {
   "taptap": {
    "server": "taptap",
-   "updatedAt": "2026-12-31 10:12:15",
-   "updatedTs": 1798683135,
+   "updatedAt": "2027-01-01 10:29:34",
+   "updatedTs": 1798770574,
    "boardTotal": 100,
    "rows": [
     {
@@ -49,6 +49,6 @@
    ]
   }
  },
- "updatedAt": "2026-12-31 10:12:15",
- "updatedTs": 1798683135
+ "updatedAt": "2027-01-01 10:29:34",
+ "updatedTs": 1798770574
 }
