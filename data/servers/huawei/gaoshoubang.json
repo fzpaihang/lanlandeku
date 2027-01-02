@@ -1,8 +1,8 @@
 {
  "board": "高手榜",
  "boardType": 1,
- "updatedAt": "2027-01-01 07:24:34",
- "updatedTs": 1798759474,
+ "updatedAt": "2027-01-02 07:28:00",
+ "updatedTs": 1798846080,
  "hasPrev": true,
  "total": 50,
  "rows": [
@@ -111,12 +111,12 @@
    "userid": 10045687937,
    "name": "温羲",
    "menpai": "虚渺宫",
-   "lv": 3539,
-   "kongfu": 1913,
-   "exp": 4449331402.4956,
-   "money": 1154007968,
-   "yueli": 1030659,
-   "xiayi": 48184,
+   "lv": 3540,
+   "kongfu": 1913.33,
+   "exp": 4451619554.2974,
+   "money": 1154891240,
+   "yueli": 1030835,
+   "xiayi": 48144,
    "looks": 7488,
    "fuyuan": null,
    "age": 398,
@@ -131,12 +131,12 @@
    "userid": 10045716411,
    "name": "卫兴言",
    "menpai": "问情宫",
-   "lv": 3515,
-   "kongfu": 1905,
-   "exp": 4360658433.2285,
-   "money": 1176842143,
-   "yueli": 952689,
-   "xiayi": 414256.5,
+   "lv": 3516,
+   "kongfu": 1905.33,
+   "exp": 4362886506.7539,
+   "money": 1177673140,
+   "yueli": 953075,
+   "xiayi": 414216.5,
    "looks": 7179,
    "fuyuan": null,
    "age": 391,
@@ -271,20 +271,20 @@
    "userid": 10045719192,
    "name": "路隐天涯",
    "menpai": "虚渺宫",
-   "lv": 3214,
-   "kongfu": 1789.44,
-   "exp": 3332659394.2343,
-   "money": 134530450.23003,
-   "yueli": 663275,
-   "xiayi": 1310899.5,
+   "lv": 3215,
+   "kongfu": 1791.11,
+   "exp": 3335554630.6061,
+   "money": 135158732.02921,
+   "yueli": 663600,
+   "xiayi": 1311399.5,
    "looks": 629,
    "fuyuan": null,
    "age": 380,
    "sex": "男",
    "wuxing": 10,
    "inheritCount": 5,
-   "prevRank": 15,
-   "delta": 1
+   "prevRank": 14,
+   "delta": 0
   },
   {
    "rank": 15,
@@ -303,8 +303,8 @@
    "sex": "男",
    "wuxing": 20,
    "inheritCount": 5,
-   "prevRank": 16,
-   "delta": 1
+   "prevRank": 15,
+   "delta": 0
   },
   {
    "rank": 16,
@@ -323,8 +323,8 @@
    "sex": "男",
    "wuxing": 10,
    "inheritCount": 5,
-   "prevRank": 17,
-   "delta": 1
+   "prevRank": 16,
+   "delta": 0
   },
   {
    "rank": 17,
@@ -343,8 +343,8 @@
    "sex": "女",
    "wuxing": 10,
    "inheritCount": 5,
-   "prevRank": 18,
-   "delta": 1
+   "prevRank": 17,
+   "delta": 0
   },
   {
    "rank": 18,
@@ -363,8 +363,8 @@
    "sex": "男",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": 19,
-   "delta": 1
+   "prevRank": 18,
+   "delta": 0
   },
   {
    "rank": 19,
@@ -383,8 +383,8 @@
    "sex": "男",
    "wuxing": 46,
    "inheritCount": 5,
-   "prevRank": 14,
-   "delta": -5
+   "prevRank": 19,
+   "delta": 0
   },
   {
    "rank": 20,
@@ -513,9 +513,9 @@
    "menpai": "天龙寺",
    "lv": 3002,
    "kongfu": 1734,
-   "exp": 2716997682.0803,
-   "money": 161699342.84816,
-   "yueli": 417475,
+   "exp": 2717437705.0803,
+   "money": 161719742.84816,
+   "yueli": 417750,
    "xiayi": -1002881,
    "looks": 6755,
    "fuyuan": null,
@@ -671,12 +671,12 @@
    "userid": 10045667700,
    "name": "夜云曦",
    "menpai": "虚渺宫",
-   "lv": 2894,
-   "kongfu": 1698,
-   "exp": 2435798357.7197,
-   "money": 67072066.8,
-   "yueli": 671724,
-   "xiayi": 450781.6,
+   "lv": 2896,
+   "kongfu": 1698.67,
+   "exp": 2440585096.4817,
+   "money": 68538939.285447,
+   "yueli": 672649,
+   "xiayi": 451701.6,
    "looks": 6531,
    "fuyuan": null,
    "age": 219,
@@ -803,8 +803,8 @@
    "sex": "女",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": null,
-   "delta": null
+   "prevRank": 40,
+   "delta": 0
   },
   {
    "rank": 41,
@@ -823,8 +823,8 @@
    "sex": "女",
    "wuxing": 11,
    "inheritCount": 5,
-   "prevRank": 40,
-   "delta": -1
+   "prevRank": 41,
+   "delta": 0
   },
   {
    "rank": 42,
@@ -843,8 +843,8 @@
    "sex": "女",
    "wuxing": 254,
    "inheritCount": 5,
-   "prevRank": 41,
-   "delta": -1
+   "prevRank": 42,
+   "delta": 0
   },
   {
    "rank": 43,
@@ -863,8 +863,8 @@
    "sex": "男",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": 42,
-   "delta": -1
+   "prevRank": 43,
+   "delta": 0
   },
   {
    "rank": 44,
@@ -883,8 +883,8 @@
    "sex": "女",
    "wuxing": 10,
    "inheritCount": 5,
-   "prevRank": 43,
-   "delta": -1
+   "prevRank": 44,
+   "delta": 0
   },
   {
    "rank": 45,
@@ -903,8 +903,8 @@
    "sex": "男",
    "wuxing": 15,
    "inheritCount": 5,
-   "prevRank": 44,
-   "delta": -1
+   "prevRank": 45,
+   "delta": 0
   },
   {
    "rank": 46,
@@ -923,8 +923,8 @@
    "sex": "男",
    "wuxing": 15,
    "inheritCount": 5,
-   "prevRank": 45,
-   "delta": -1
+   "prevRank": 46,
+   "delta": 0
   },
   {
    "rank": 47,
@@ -943,8 +943,8 @@
    "sex": "女",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": 46,
-   "delta": -1
+   "prevRank": 47,
+   "delta": 0
   },
   {
    "rank": 48,
@@ -963,8 +963,8 @@
    "sex": "男",
    "wuxing": 199,
    "inheritCount": 5,
-   "prevRank": 47,
-   "delta": -1
+   "prevRank": 48,
+   "delta": 0
   },
   {
    "rank": 49,
@@ -983,8 +983,8 @@
    "sex": "男",
    "wuxing": 255,
    "inheritCount": 5,
-   "prevRank": 48,
-   "delta": -1
+   "prevRank": 49,
+   "delta": 0
   },
   {
    "rank": 50,
@@ -1003,8 +1003,8 @@
    "sex": "女",
    "wuxing": 20,
    "inheritCount": 5,
-   "prevRank": 49,
-   "delta": -1
+   "prevRank": 50,
+   "delta": 0
   }
  ]
 }
