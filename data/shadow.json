@@ -2,8 +2,8 @@
  "servers": {
   "taptap": {
    "server": "taptap",
-   "updatedAt": "2027-01-01 10:29:34",
-   "updatedTs": 1798770574,
+   "updatedAt": "2027-01-02 10:27:06",
+   "updatedTs": 1798856826,
    "boardTotal": 100,
    "rows": [
     {
@@ -31,15 +31,15 @@
      "userid": 6622657,
      "name": "微生梦",
      "menpai": "蓬莱岛",
-     "lv": 3478,
-     "kongfu": 1892.67,
-     "exp": 4223528645.5633,
-     "money": 387121342.53186,
-     "yueli": 757097,
-     "xiayi": 191052,
+     "lv": 3479,
+     "kongfu": 1893,
+     "exp": 4228142510.4119,
+     "money": 388326960,
+     "yueli": 757860,
+     "xiayi": 191552,
      "looks": 4201,
      "fuyuan": null,
-     "age": 395,
+     "age": 396,
      "sex": "女",
      "wuxing": 175,
      "inheritCount": 5,
@@ -49,6 +49,6 @@
    ]
   }
  },
- "updatedAt": "2027-01-01 10:29:34",
- "updatedTs": 1798770574
+ "updatedAt": "2027-01-02 10:27:06",
+ "updatedTs": 1798856826
 }
